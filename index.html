@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Reveal — Hover Magnifier Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">Interactive image study</p>
+    <h1>Look a little closer.</h1>
+    <p class="intro">
+      Hover over an image to reveal its alternate version through the
+      magnifying-glass window. The lens shows the corresponding part
+      of the alternate image at the same scale as the original.
+      Each card uses a simple geometric illustration as a stand-in for an image.
+    </p>
+
+    <section class="grid" aria-label="Image cards">
+
+      <!-- STUDY 01: BOTANICAL LANDSCAPE -->
+      <article class="card">
+        <div class="image-wrap" style="--base:#c9e5df; --alternate:#f0c0a4;">
+          <div class="base-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#c9e5df"/>
+              <circle cx="625" cy="145" r="76" fill="#f6d58c"/>
+              <path d="M0 470 Q180 365 355 465 T800 430 V640 H0Z" fill="#78aaa0"/>
+              <path d="M0 535 Q190 455 380 530 T800 500 V640 H0Z" fill="#477f78"/>
+              <path d="M365 500 C330 390 355 280 420 205 C485 285 505 390 465 500Z" fill="#f4eee0"/>
+              <path d="M410 480 C400 365 415 290 420 205 C450 300 470 390 455 480Z" fill="#d88f73"/>
+              <path d="M405 300 L300 220 M420 330 L535 235 M390 375 L280 335 M445 385 L555 330" stroke="#477f78" stroke-width="22" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="alternate-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#f0c0a4"/>
+              <circle cx="625" cy="145" r="76" fill="#f8e2a9"/>
+              <path d="M0 470 Q180 365 355 465 T800 430 V640 H0Z" fill="#b86f60"/>
+              <path d="M0 535 Q190 455 380 530 T800 500 V640 H0Z" fill="#784f59"/>
+              <path d="M365 500 C330 390 355 280 420 205 C485 285 505 390 465 500Z" fill="#f8e9d6"/>
+              <path d="M410 480 C400 365 415 290 420 205 C450 300 470 390 455 480Z" fill="#d88f73"/>
+              <path d="M405 300 L300 220 M420 330 L535 235 M390 375 L280 335 M445 385 L555 330" stroke="#784f59" stroke-width="22" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-copy">
+          <h2>Study 01 — Botanical landscape</h2>
+          <p>A stylized plant form against layered rolling hills; the lens reveals a warmer alternate composition.</p>
+        </div>
+      </article>
+
+      <!-- STUDY 02: MOUNTAIN SCENE -->
+      <article class="card">
+        <div class="image-wrap" style="--base:#c7d5ed; --alternate:#e9d58e;">
+          <div class="base-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#c7d5ed"/>
+              <circle cx="580" cy="145" r="88" fill="#f6d58c"/>
+              <path d="M0 480 L190 210 L355 440 L500 250 L800 500 V640 H0Z" fill="#7188ad"/>
+              <path d="M190 210 L140 285 L205 265 L245 330 L285 320Z" fill="#f4f2e9"/>
+              <path d="M500 250 L450 325 L510 305 L555 365 L595 340Z" fill="#f4f2e9"/>
+              <path d="M0 500 Q200 455 400 505 T800 490 V640 H0Z" fill="#6f9b9a"/>
+              <path d="M0 560 Q230 510 450 560 T800 540 V640 H0Z" fill="#426f78"/>
+              <path d="M105 500 Q125 420 145 500 M145 500 Q175 405 205 500" fill="none" stroke="#315f66" stroke-width="16" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="alternate-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#e9d58e"/>
+              <circle cx="580" cy="145" r="88" fill="#fff0c9"/>
+              <path d="M0 480 L190 210 L355 440 L500 250 L800 500 V640 H0Z" fill="#bd8663"/>
+              <path d="M190 210 L140 285 L205 265 L245 330 L285 320Z" fill="#fff4d9"/>
+              <path d="M500 250 L450 325 L510 305 L555 365 L595 340Z" fill="#fff4d9"/>
+              <path d="M0 500 Q200 455 400 505 T800 490 V640 H0Z" fill="#789b72"/>
+              <path d="M0 560 Q230 510 450 560 T800 540 V640 H0Z" fill="#496b57"/>
+              <path d="M105 500 Q125 420 145 500 M145 500 Q175 405 205 500" fill="none" stroke="#496b57" stroke-width="16" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-copy">
+          <h2>Study 02 — Mountain scene</h2>
+          <p>Simple geometric peaks, a sun, and layered foreground shapes in two different palettes.</p>
+        </div>
+      </article>
+
+      <!-- STUDY 03: CERAMIC CUP -->
+      <article class="card">
+        <div class="image-wrap" style="--base:#e5cfc0; --alternate:#b9d8ce;">
+          <div class="base-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#e5cfc0"/>
+              <circle cx="180" cy="150" r="95" fill="#f4e6d8"/>
+              <ellipse cx="420" cy="505" rx="245" ry="62" fill="#bd9580" opacity=".45"/>
+              <path d="M260 255 Q400 215 540 255 L510 475 Q400 530 290 475Z" fill="#f8f1e8"/>
+              <path d="M275 270 Q400 235 525 270 L510 330 Q400 365 290 330Z" fill="#9a6b55"/>
+              <path d="M300 325 Q400 355 500 325 L485 455 Q400 490 315 455Z" fill="#c78e6c"/>
+              <path d="M535 300 C655 285 660 440 520 430" fill="none" stroke="#f8f1e8" stroke-width="35"/>
+              <path d="M335 280 Q400 250 465 280" fill="none" stroke="#f0d9bd" stroke-width="12" stroke-linecap="round"/>
+              <path d="M365 395 Q400 365 435 395" fill="none" stroke="#f4dfc9" stroke-width="13" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="alternate-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#b9d8ce"/>
+              <circle cx="625" cy="145" r="92" fill="#e9f0d8"/>
+              <ellipse cx="420" cy="505" rx="245" ry="62" fill="#638f83" opacity=".4"/>
+              <path d="M260 255 Q400 215 540 255 L510 475 Q400 530 290 475Z" fill="#f3ead7"/>
+              <path d="M275 270 Q400 235 525 270 L510 330 Q400 365 290 330Z" fill="#557e70"/>
+              <path d="M300 325 Q400 355 500 325 L485 455 Q400 490 315 455Z" fill="#d5a477"/>
+              <path d="M535 300 C655 285 660 440 520 430" fill="none" stroke="#f3ead7" stroke-width="35"/>
+              <path d="M335 280 Q400 250 465 280" fill="none" stroke="#d9e8d8" stroke-width="12" stroke-linecap="round"/>
+              <path d="M365 395 Q400 365 435 395" fill="none" stroke="#fff0d8" stroke-width="13" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-copy">
+          <h2>Study 03 — Ceramic cup</h2>
+          <p>A minimal cup illustration with bold, overlapping shapes and a contrasting alternate version.</p>
+        </div>
+      </article>
+
+      <!-- STUDY 04: BUSY STREET -->
+      <article class="card">
+        <div class="image-wrap" style="--base:#d9e2df; --alternate:#e7d9c8;">
+          <div class="base-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#d9e2df"/>
+              <rect y="355" width="800" height="285" fill="#aebbb7"/>
+              <path d="M0 0H150V355H0Z M180 70H330V355H180Z M570 35H800V355H570Z" fill="#b7c7c2"/>
+              <path d="M30 45H120V130H30Z M205 105H300V185H205Z M610 80H755V165H610Z" fill="#eaf0ed"/>
+              <path d="M0 390H800 M0 520H800" stroke="#f4f0df" stroke-width="8" stroke-dasharray="48 34"/>
+              <g stroke="#354a47" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <circle cx="175" cy="300" r="25" fill="#e9c6a6" stroke="none"/>
+                <path d="M175 330V430 M175 355L135 395 M175 355L210 390 M175 430L145 495 M175 430L205 495"/>
+                <circle cx="430" cy="290" r="27" fill="#c98f70" stroke="none"/>
+                <path d="M430 322V430 M430 350L390 385 M430 350L470 385 M430 430L400 500 M430 430L460 500"/>
+                <circle cx="625" cy="315" r="23" fill="#e7bd96" stroke="none"/>
+                <path d="M625 344V435 M625 365L590 400 M625 365L660 395 M625 435L600 495 M625 435L650 495"/>
+                <circle cx="315" cy="390" r="19" fill="#d6a887" stroke="none"/>
+                <path d="M315 414V480 M315 430L285 455 M315 430L345 455 M315 480L295 525 M315 480L338 525"/>
+              </g>
+              <g fill="#547d75">
+                <path d="M145 340H205L215 430H135Z"/>
+                <path d="M400 332H460L475 430H385Z"/>
+                <path d="M600 355H650L660 435H590Z"/>
+              </g>
+              <g fill="#f0e7d8">
+                <rect x="150" y="497" width="50" height="9" rx="4"/>
+                <rect x="405" y="502" width="50" height="9" rx="4"/>
+                <rect x="603" y="497" width="45" height="9" rx="4"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="alternate-image">
+            <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="640" fill="#e7d9c8"/>
+              <rect y="355" width="800" height="285" fill="#c5a995"/>
+              <path d="M0 0H150V355H0Z M180 70H330V355H180Z M570 35H800V355H570Z" fill="#c9b8a8"/>
+              <path d="M30 45H120V130H30Z M205 105H300V185H205Z M610 80H755V165H610Z" fill="#f4eadc"/>
+              <path d="M0 390H800 M0 520H800" stroke="#fff6e8" stroke-width="8" stroke-dasharray="48 34"/>
+              <g stroke="#6c5147" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <circle cx="175" cy="300" r="25" fill="#e9c6a6" stroke="none"/>
+                <path d="M175 330V430 M175 355L135 395 M175 355L210 390 M175 430L145 495 M175 430L205 495"/>
+                <circle cx="430" cy="290" r="27" fill="#c98f70" stroke="none"/>
+                <path d="M430 322V430 M430 350L390 385 M430 350L470 385 M430 430L400 500 M430 430L460 500"/>
+                <circle cx="625" cy="315" r="23" fill="#e7bd96" stroke="none"/>
+                <path d="M625 344V435 M625 365L590 400 M625 365L660 395 M625 435L600 495 M625 435L650 495"/>
+                <circle cx="315" cy="390" r="19" fill="#d6a887" stroke="none"/>
+                <path d="M315 414V480 M315 430L285 455 M315 430L345 455 M315 480L295 525 M315 480L338 525"/>
+              </g>
+              <g fill="#a66f5b">
+                <path d="M145 340H205L215 430H135Z"/>
+                <path d="M400 332H460L475 430H385Z"/>
+                <path d="M600 355H650L660 435H590Z"/>
+              </g>
+              <g fill="#f7e8d5">
+                <rect x="150" y="497" width="50" height="9" rx="4"/>
+                <rect x="405" y="502" width="50" height="9" rx="4"/>
+                <rect x="603" y="497" width="45" height="9" rx="4"/>
+              </g>
+
+              <!-- Hidden geolocation-style circular tag -->
+              <path d="M430 260L430 275" stroke="#8e5549" stroke-width="7" stroke-linecap="round"/>
+              <path d="M430 190C407 190 390 207 390 229C390 252 430 278 430 278C430 278 470 252 470 229C470 207 453 190 430 190Z" fill="#fff8ed" stroke="#8e5549" stroke-width="7"/>
+              <circle cx="430" cy="229" r="19" fill="#d77f68"/>
+              <circle cx="430" cy="229" r="7" fill="#fff8ed"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-copy">
+          <h2>Study 04 — Busy street</h2>
+          <p>A crowd of simple pedestrians in an urban street scene, with a hidden geolocation-style circular marker above one figure’s head.</p>
+        </div>
+      </article>
+
+    </section>
+
+    <div class="hint">
+      <span class="hint-dot"></span>
+      Move your cursor over any image to inspect its alternate.
+    </div>
+  </main>
+
+  <!-- Magnifying glass -->
+  <div class="magnifier" id="magnifier" aria-hidden="true">
+    <div class="magnifier-content" id="magnifierContent"></div>
+    <div class="lens-shine"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
